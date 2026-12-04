@@ -2,6 +2,11 @@
 
 Sistema de gerenciamento de biblioteca (livros, usuários e empréstimos) feito com Next.js e SQLite para a disciplina de Programação 4.
 
+## Integrantes do grupo
+
+- Andrew Freitas
+- Matheus Mendes
+
 ## Como rodar
 
 1. Instale o Node.js 24.
